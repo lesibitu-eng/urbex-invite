@@ -1,0 +1,6 @@
+{
+  "name": "A FORMAL INTERVENTION",
+  "description": "A deadpan, mobile-first urban exploration intervention built to get stubborn friends off their phones and outside.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
